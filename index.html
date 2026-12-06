@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Khitanan — Erlangga Prabu Mubarak</title>
+  <meta name="description" content="Undangan Khitanan Erlangga Prabu Mubarak — Sabtu, 26 Desember 2026 di Jati Mulya, Sepatan Timur, Kab. Tangerang, Banten." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cinzel:wght@600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="is-locked">
+  <audio id="bgMusic" loop preload="auto">
+    <source src="assets/WhatsApp%20Audio%202026-12-06%20at%2002.31.40.mpeg" type="audio/mpeg" />
+  </audio>
+
+  <button id="autoScrollToggle" class="scroll-fab is-hidden" type="button" aria-label="Aktifkan gulir otomatis" title="Gulir Otomatis">
+    <span class="fab-ring"></span>
+    <svg class="scroll-fab__icon scroll-fab__icon--play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12 4a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42L11 14.59V5a1 1 0 0 1 1-1zm-6 15a1 1 0 0 1 1-1h10a1 1 0 1 1 0 2H7a1 1 0 0 1-1-1z" />
+    </svg>
+    <svg class="scroll-fab__icon scroll-fab__icon--pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M7 5h3v14H7zm7 0h3v14h-3z" />
+    </svg>
+  </button>
+
+  <button id="musicToggle" class="music-fab is-hidden" type="button" aria-label="Jeda musik latar" title="Putar / Jeda Musik Latar">
+    <span class="music-fab__ring"></span>
+    <svg class="music-fab__icon music-fab__icon--play" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3h-6z" />
+    </svg>
+    <svg class="music-fab__icon music-fab__icon--pause" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M6 5h4v14H6zm8 0h4v14h-4z" />
+    </svg>
+  </button>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <section id="cover" class="cover" aria-label="Sampul Undangan">
+    <div class="gigi-balang gigi-balang--fixed" aria-hidden="true"></div>
+
+    <div class="cover__stage">
+      <div class="cover__card">
+        <div class="cover__grid">
+          <div class="cover__intro">
+            <p class="cover__script">Khitanan</p>
+            <h1 class="cover__name">ERLANGGA PRABU MUBARAK</h1>
+            <p class="cover__date">SABTU, 26 DESEMBER 2026</p>
+
+            <div id="guestBox" class="guest-box is-hidden">
+              <span class="guest-box__label">Kepada Yth. Bapak/Ibu/Saudara/i</span>
+              <strong id="guestName" class="guest-box__name"></strong>
+            </div>
+
+            <button id="openInvitationBtn" class="btn-betawi btn-betawi--cover" type="button">
+              <span class="btn-betawi__inner">
+                <svg class="btn-betawi__icon" viewBox="0 0 36 28" fill="none" aria-hidden="true">
+                  <path d="M3 10.5L18 2L33 10.5V25C33 26.1046 32.1046 27 31 27H5C3.89543 27 3 26.1046 3 25V10.5Z" fill="#FFFFFF" />
+                  <path d="M3 11L18 20L33 11" stroke="#EF6128" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                  <path d="M3 25L13 17M33 25L23 17" stroke="#EF6128" stroke-width="2" stroke-linecap="round" />
+                  <path d="M12 10H24" stroke="#EF6128" stroke-width="1.8" stroke-linecap="round" />
+                </svg>
+                <span>Buka Undangan</span>
+              </span>
+            </button>
+          </div>
+
+          <div class="cover__photo-wrap">
+            <div class="arch-photo arch-photo--hero">
+              <img src="assets/ERLANGGA%20PRABU%20MUBARAK%20(2)%201.png" alt="Potret Erlangga Prabu Mubarak mengenakan busana adat Betawi" />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="cover__scene" aria-hidden="true">
+        <svg class="rumah-betawi" viewBox="0 0 420 170" preserveAspectRatio="xMidYMax meet" xmlns="http://www.w3.org/2000/svg">
+          <polygon points="35,44 385,44 410,60 10,60" fill="#D4742C" stroke="#8C4110" stroke-width="2"/>
+          <rect x="18" y="44" width="384" height="7" fill="#B5591B"/>
+          <rect x="10" y="60" width="400" height="8" fill="#F29E38"/>
+          <rect x="10" y="68" width="400" height="4" fill="#D94E28"/>
+
+          <rect x="28" y="72" width="364" height="82" fill="#F6DF6C"/>
+          <rect x="28" y="72" width="364" height="10" fill="#1F7A3E"/>
+
+          <rect x="46" y="88" width="68" height="48" fill="#C97C1B" stroke="#1F7A3E" stroke-width="2.5"/>
+          <line x1="80" y1="88" x2="80" y2="136" stroke="#8C4F08" stroke-width="2"/>
+          <g stroke="#9E5E10" stroke-width="1.5">
+            <line x1="52" y1="96" x2="75" y2="96"/><line x1="52" y1="103" x2="75" y2="103"/>
+            <line x1="52" y1="110" x2="75" y2="110"/><line x1="52" y1="117" x2="75" y2="117"/>
+            <line x1="52" y1="124" x2="75" y2="124"/><line x1="85" y1="96" x2="108" y2="96"/>
+            <line x1="85" y1="103" x2="108" y2="103"/><line x1="85" y1="110" x2="108" y2="110"/>
+            <line x1="85" y1="117" x2="108" y2="117"/><line x1="85" y1="124" x2="108" y2="124"/>
+          </g>
+
+          <rect x="166" y="84" width="88" height="70" fill="#C97C1B" stroke="#1F7A3E" stroke-width="2.5"/>
+          <line x1="210" y1="84" x2="210" y2="154" stroke="#7A4206" stroke-width="2.5"/>
+          <rect x="174" y="92" width="28" height="24" fill="#E39B32" stroke="#8C4F08" stroke-width="1.5"/>
+          <rect x="218" y="92" width="28" height="24" fill="#E39B32" stroke="#8C4F08" stroke-width="1.5"/>
+          <rect x="174" y="122" width="28" height="24" fill="#B86B14" stroke="#8C4F08" stroke-width="1.5"/>
+          <rect x="218" y="122" width="28" height="24" fill="#B86B14" stroke="#8C4F08" stroke-width="1.5"/>
+
+          <rect x="306" y="88" width="68" height="48" fill="#C97C1B" stroke="#1F7A3E" stroke-width="2.5"/>
+          <line x1="340" y1="88" x2="340" y2="136" stroke="#8C4F08" stroke-width="2"/>
+          <g stroke="#9E5E10" stroke-width="1.5">
+            <line x1="312" y1="96" x2="335" y2="96"/><line x1="312" y1="103" x2="335" y2="103"/>
+            <line x1="312" y1="110" x2="335" y2="110"/><line x1="312" y1="117" x2="335" y2="117"/>
+            <line x1="312" y1="124" x2="335" y2="124"/><line x1="345" y1="96" x2="368" y2="96"/>
+            <line x1="345" y1="103" x2="368" y2="103"/><line x1="345" y1="110" x2="368" y2="110"/>
+            <line x1="345" y1="117" x2="368" y2="117"/><line x1="345" y1="124" x2="368" y2="124"/>
+          </g>
+
+          <rect x="24" y="72" width="12" height="82" fill="#1F7A3E"/>
+          <rect x="128" y="72" width="12" height="82" fill="#1F7A3E"/>
+          <rect x="280" y="72" width="12" height="82" fill="#1F7A3E"/>
+          <rect x="384" y="72" width="12" height="82" fill="#1F7A3E"/>
+
+          <rect x="36" y="138" width="92" height="16" fill="#E8CA48" stroke="#1F7A3E" stroke-width="1.5"/>
+          <rect x="292" y="138" width="92" height="16" fill="#E8CA48" stroke="#1F7A3E" stroke-width="1.5"/>
+
+          <rect x="20" y="152" width="380" height="8" fill="#B9C2C7"/>
+          <rect x="148" y="158" width="124" height="6" fill="#9AA4AA"/>
+          <rect x="136" y="164" width="148" height="6" fill="#7D888E"/>
+        </svg>
+
+        <img class="cultural-figure cultural-figure--left" src="assets/ERLANGGA%20PRABU%20MUBARAK%202%20(3).png" alt="" />
+        <img class="cultural-figure cultural-figure--right" src="assets/ERLANGGA%20PRABU%20MUBARAK%203.png" alt="" />
+      </div>
+    </div>
+  </section>
+
+  <main id="invitation" class="invitation is-hidden" aria-hidden="true">
+    <div class="gigi-balang" aria-hidden="true"></div>
+
+    <div class="invitation__container">
+      <section class="paper-card paper-card--top" aria-labelledby="salam-heading">
+        <div class="card-grid-intro">
+          <div class="card-grid-intro__text reveal">
+            <h2 id="salam-heading" class="salam-title">Assalamu'alaikum Warahmatullahi Wabarakatuh</h2>
+
+            <p class="body-copy">
+              Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud menyelenggarakan acara khitanan putra kami sebagai salah satu bentuk rasa syukur atas nikmat dan karunia-Nya.
+            </p>
+            <p class="body-copy">
+              Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada putra kami.
+            </p>
+          </div>
+
+          <div class="card-grid-intro__media reveal reveal--zoom">
+            <div class="arch-photo arch-photo--family">
+              <img src="assets/ERLANGGA%20PRABU%20MUBARAK%20(4)%201.png" alt="Foto Keluarga Bapak Dodi Wahyudi, Ibu Dhiah Yuliawati Indah Sari, dan Erlangga Prabu Mubarak" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="honoree reveal">
+          <p class="honoree__label">PUTRA TERCINTA KAMI</p>
+          <h3 class="honoree__name">ERLANGGA PRABU MUBARAK</h3>
+
+          <div class="parents">
+            <p class="parents__prefix">Putra dari:</p>
+            <p class="parents__name">Bapak Dodi Wahyudi</p>
+            <p class="parents__amp">&amp;</p>
+            <p class="parents__name">Ibu Dhiah Yuliawati Indah Sari</p>
+          </div>
+
+          <p class="prayer-copy">
+            Semoga menjadi anak yang saleh, berbakti kepada kedua orangtua, memiliki akhlak mulia, serta tumbuh menjadi pribadi yang membanggakan keluarga.
+          </p>
+        </div>
+
+        <div class="countdown-wrap reveal">
+          <p class="countdown-caption">Menuju Hari Bahagia • 26 Desember 2026</p>
+          <div class="countdown" aria-label="Hitung mundur menuju acara khitanan 26 Desember 2026">
+            <div class="countdown__item reveal-stagger" style="--stagger: 0">
+              <span id="cd-days" class="countdown__num">00</span>
+              <span class="countdown__label">Hari</span>
+            </div>
+            <div class="countdown__item reveal-stagger" style="--stagger: 1">
+              <span id="cd-hours" class="countdown__num">00</span>
+              <span class="countdown__label">Jam</span>
+            </div>
+            <div class="countdown__item reveal-stagger" style="--stagger: 2">
+              <span id="cd-minutes" class="countdown__num">00</span>
+              <span class="countdown__label">Menit</span>
+            </div>
+            <div class="countdown__item reveal-stagger" style="--stagger: 3">
+              <span id="cd-seconds" class="countdown__num">00</span>
+              <span class="countdown__label">Detik</span>
+            </div>
+          </div>
+          <p id="countdownStatus" class="countdown__status is-hidden"></p>
+        </div>
+
+        <div class="calendar-action reveal">
+          <button id="calendarBtn" class="btn-calendar" type="button">
+            <img class="btn-calendar__icon" src="assets/Group%2013.png" alt="" />
+            <span class="btn-calendar__text">DISIMPAN DI KALENDER</span>
+          </button>
+          <div id="calendarMenu" class="calendar-menu is-hidden" role="menu">
+            <a id="gcalLink" class="calendar-menu__item" href="#" target="_blank" rel="noopener noreferrer" role="menuitem">
+              Tambah ke Google Calendar
+            </a>
+            <button id="icsDownloadBtn" class="calendar-menu__item" type="button" role="menuitem">
+              Unduh File Kalender (.ics)
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="photo-break reveal" aria-label="Potret Erlangga Prabu Mubarak">
+        <img class="kembang-kelapa-pair" src="assets/Group%2017%20(1).png" alt="" aria-hidden="true" loading="lazy" />
+
+        <div class="arch-photo arch-photo--mid">
+          <img src="assets/ERLANGGA%20PRABU%20MUBARAK%20(2)%201.png" alt="Erlangga Prabu Mubarak berpose silat Betawi" loading="lazy" />
+        </div>
+      </section>
+
+      <section class="paper-card paper-card--bottom" aria-labelledby="waktu-heading">
+        <img class="card-watermark-img" src="assets/Group%2017%20(1).png" alt="" aria-hidden="true" loading="lazy" />
+
+        <h2 id="waktu-heading" class="section-heading reveal">WAKTU DAN TEMPAT</h2>
+
+        <div class="event-layout">
+          <div class="event-details reveal">
+            <p class="body-copy">
+              Dengan penuh rasa bahagia, kami mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara khitanan putra kami yang akan diselenggarakan pada:
+            </p>
+
+            <div class="event-info">
+              <p class="event-info__line"><strong>Sabtu, 26 Desember 2026</strong></p>
+              <p class="event-info__line"><strong>Jam : 09.00 - Selesai</strong></p>
+              <div class="event-info__place">
+                <p class="event-info__label">Tempat :</p>
+                <p class="event-info__address">
+                  <strong>Jati Mulya, Kec. Sepatan Tim., Kab. Tangerang,<br />Banten 15520</strong>
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="event-map reveal reveal--zoom">
+            <div class="qr-frame">
+              <img src="assets/Tanpa%20judul%201.png" alt="QR Code Lokasi Acara Khitanan" loading="lazy" />
+            </div>
+
+            <a
+              class="btn-betawi btn-betawi--location"
+              href="https://www.google.com/maps/search/?api=1&query=Jati+Mulya%2C+Kec.+Sepatan+Tim.%2C+Kab.+Tangerang%2C+Banten+15520"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Buka lokasi acara di Google Maps"
+            >
+              <span class="btn-betawi__inner">
+                <svg class="btn-betawi__pin" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z" />
+                </svg>
+                <span>Buka Google Maps</span>
+              </span>
+            </a>
+          </div>
+        </div>
+
+        <hr class="section-divider reveal" />
+
+        <div class="thankyou-section reveal">
+          <h2 class="section-heading">TERIMA KASIH</h2>
+
+          <p class="body-copy">
+            Merupakan suatu kebahagiaan dan kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir serta memberikan doa restu kepada putra kami.
+          </p>
+          <p class="body-copy">
+            Bagi yang berhalangan hadir dan ingin menyampaikan tanda kasih, kami menyediakan kemudahan melalui rekening berikut:
+          </p>
+
+          <div class="gift-grid">
+            <button class="gift-card" type="button" data-copy="0232069515" data-bank="BNI" aria-label="Salin nomor rekening BNI 0232069515">
+              <img class="gift-card__logo gift-card__logo--bni" src="assets/ERLANGGA%20PRABU%20MUBARAK%20(5)%202.png" alt="Logo Bank BNI" loading="lazy" />
+              <span class="gift-card__number">0232069515</span>
+              <span class="gift-card__owner">A/n Dodi wahyudi</span>
+              <span class="gift-card__hint">Ketuk untuk menyalin</span>
+            </button>
+
+            <button class="gift-card" type="button" data-copy="089681628155" data-bank="DANA" aria-label="Salin nomor DANA 089681628155">
+              <img class="gift-card__logo gift-card__logo--dana" src="assets/ERLANGGA%20PRABU%20MUBARAK%20(5)%201.png" alt="Logo DANA" loading="lazy" />
+              <span class="gift-card__number">089681628155</span>
+              <span class="gift-card__owner">A/n Dodi wahyudi</span>
+              <span class="gift-card__hint">Ketuk untuk menyalin</span>
+            </button>
+          </div>
+
+          <p class="body-copy">
+            Atas segala perhatian, kehadiran, dan doa yang diberikan, kami mengucapkan terima kasih.
+          </p>
+
+          <p class="salam-closing">Wassalamu'alaikum Warahmatullahi Wabarakatuh</p>
+
+          <div class="signoff">
+            <p class="signoff__intro">Hormat kami,</p>
+            <p class="signoff__family"><strong>Keluarga Besar</strong></p>
+            <p class="signoff__parent">Bapak Dodi Wahyudi</p>
+            <p class="signoff__dan">dan</p>
+            <p class="signoff__parent">Ibu Dhiah Yuliawati Indah Sari</p>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <footer class="invitation__footer" aria-hidden="true">
+      <img class="footer-figure footer-figure--left" src="assets/ERLANGGA%20PRABU%20MUBARAK%202%20(3).png" alt="" loading="lazy" />
+      <img class="footer-figure footer-figure--right" src="assets/ERLANGGA%20PRABU%20MUBARAK%203.png" alt="" loading="lazy" />
+    </footer>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
